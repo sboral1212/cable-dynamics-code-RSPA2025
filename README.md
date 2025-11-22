@@ -4,7 +4,7 @@ This repository contains MATLAB implementations for:
 
 Multi-Harmonic Balance Method (MHBM) for periodic steady-state analysis
 
-Time-Domain dynamic simulation of a lazy-wave / catenary cable
+Time-Domain dynamic simulation of a submarine cable
 
 To run the codes:
 
