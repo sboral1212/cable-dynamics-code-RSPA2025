@@ -1,11 +1,26 @@
 # cable-dynamics-code-RSPA2025
 
-/ (root)
-│
-├── main_MHBM.m                 % Main script for Multi-Harmonic Balance Method
-├── main_TimeDomain.m           % Main script for time-domain simulation
-│
-├── run_mhbm.p                  % Core MHBM driver (protected)
-├── run_TD.p                    % Core time-domain driver (protected)
-│
-or details please contact the corresponding author of the manuscript.
+This repository contains MATLAB implementations for:
+
+Multi-Harmonic Balance Method (MHBM) for periodic steady-state analysis
+
+Time-Domain dynamic simulation of a lazy-wave / catenary cable
+
+To run the codes:
+
+Multi-Harmonic Balance
+main_MHBM
+
+Time-Domain Simulation
+main_TimeDomain
+
+
+The core solvers are provided as protected MATLAB .p files:
+
+run_mhbm.p
+
+run_TD.p
+
+These allow full execution of the models while keeping internal implementation protected.
+
+For details, please contact the corresponding author.
